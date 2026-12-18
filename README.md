@@ -1,27 +1,26 @@
 <div align="center">
 <p align="center">
   <img
-    src="https://files.catbox.moe/xekoin.jpg"
+    src="https://64.media.tumblr.com/aee3cadf7c4409afaf91e3b8b4c89887/0d6cdf0e7d1db038-c7/s2048x3072/f962d4ea3babe91782b583740cca3607837627de.gifv"
     width="315"
-    
-  <br><br>
-[![Hits](https://hits.sh/github.com/autopsiophilia.svg?style=plastic&label=%E2%99%A1%E2%80%83%20check%20ins%20!%E2%80%83%20&extraCount=171&color=F8F8F8&labelColor=fc2281&logo=bat)](https://hits.sh/github.com/autopsiophilia/)
+<div align="center">
+
+  
 <details>
-<summary>byiㅤ[:✙:] ᴗ͈) </summary>
-<sup> <br>dbls dni, ns crybunny yume.  fndm iwec<br>♡  pref any/it prns + soft/medical terms.  semi active <br><br> c+h enc. hvy touch/cuddle comf<br>𓏼  ʚ⠀ິɞ  always iwc + dncoveruf ou copy our skins</sup>
+  <summary>about us & dni ⎯⎯⎯ byi</summary><br>
+  
+ <sup> <br>fair greetings, we are bat.  but you may also call us rllas ou esme<br>ꫂ᭪  ceutrism, call us whtv + soft/angelic terms, vampiric/canine terms are iffish.  semi active <br><br> c+h enc. hvy touch/cuddle comf<br>―  ♪  always intwcaut + dncoveruf ou copy our skins<sup> <br>
+
+<sup> <br>we temphide freely,   esp. if you push our buttons. <br>꣑ৎ  always oftb,   we discnnt oftn.<br><br>low empathy unless slctv   +   strong anger issues<br>quick note.   we will lash out w/o warning given if provoked.</sup>
+
+<sup> <br>but, though, nonetheless, ⎯⎯⎯  we can be kind hearted. <br>♫  we are doe eyed,   so if we seem fond of you, we will be sweet & affectionate.<br><br>we have mdd adhd & gad.   pls   intwcaut.<br>as we may have these disorders,   this may affect how we feel, especially w/ hvy moodswings.</sup>
+
+
 </details>
 
-<details>
-<summary>♡</summary>
-<sup> <br>♪ ͡11 . 23  loml
-<a href="https://github.com/MAFIAPUP">(˶˃ᆺ˂˶)</a><br>♡  we adore you birdy, truly do.<br>
-</details>
-
-<details>
-<summary>dniㅤଘ(|lI.‸.)</summary>
-<sup> <br>we temphide freely,   esp. if you piss us off. <br>♡  chronically offtab,   we disconnect oftn.<br><br>low empathy unless selct   +   strong anger issues<br>quick note.   we will lash out w/o warning given if provoked.</sup>
-</details>
-
-
-
-</div>
+ <div align="center">
+<p align="center">
+  <img
+    src="https://64.media.tumblr.com/aee3cadf7c4409afaf91e3b8b4c89887/0d6cdf0e7d1db038-c7/s2048x3072/f962d4ea3babe91782b583740cca3607837627de.gifv"
+    width="315"
+<div align="center">
