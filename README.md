@@ -13,7 +13,7 @@
 
 <sup> <br>we temphide freely,   esp. if you push our buttons. <br>꣑ৎ  always oftb,   we discnnt oftn.<br><br>low empathy unless slctv   +   strong anger issues<br>quick note.   we will lash out w/o warning given if provoked.</sup>
 
-<sup> <br>but, though, nonetheless, ⎯⎯⎯  we can be kind hearted. <br>♫  we are doe eyed,   so if we seem fond of you, we will be sweet & affectionate.<br><br>we have mdd adhd & gad.   pls do intwcaut.<br>as we may have these disorders,   this may affect how we feel, especially w/ hvy moodswings.</sup>
+<sup> <br>but, though, nonetheless, ⎯⎯⎯  we can be kind hearted. <br>♫  we are doe eyed,   so if we seem fond of you, we will be sweet & affectionate.<br><br>we have mdd adhd & gad.   pls do intwcaut.<br>as we may have these disorders,   this may affect how we feel, especially w/ hvy moodswings.</sup>
 
 
 </details>
